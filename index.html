@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JHLOGIS | 공식 개발자 웹사이트</title>
+  <meta name="description" content="JHLOGIS 공식 개발자 웹사이트. 슬기로운 택배생활 등 모바일 애플리케이션을 개발하고 운영합니다.">
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #172033;
+      --muted: #667085;
+      --line: #e6eaf0;
+      --accent: #2563eb;
+      --accent-soft: #eaf1ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap {
+      width: min(920px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+    header {
+      padding: 56px 0 28px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 28px;
+      letter-spacing: -0.02em;
+    }
+    .badge {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .hero {
+      margin-top: 18px;
+      font-size: clamp(28px, 5vw, 46px);
+      line-height: 1.2;
+      letter-spacing: -0.04em;
+      max-width: 760px;
+    }
+    .sub {
+      color: var(--muted);
+      font-size: 17px;
+      max-width: 720px;
+      margin-top: 14px;
+    }
+    main {
+      display: grid;
+      gap: 18px;
+      padding-bottom: 48px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 6px 22px rgba(16, 24, 40, 0.04);
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 20px;
+      letter-spacing: -0.02em;
+    }
+    p { margin: 0; }
+    .app-name {
+      font-weight: 800;
+      font-size: 22px;
+      margin-bottom: 6px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 8px;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    a.btn {
+      text-decoration: none;
+      color: var(--text);
+      border: 1px solid var(--line);
+      background: #fff;
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+    a.btn.primary {
+      color: #fff;
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+    .contact {
+      display: grid;
+      gap: 8px;
+      color: var(--muted);
+    }
+    .contact strong { color: var(--text); }
+    footer {
+      padding: 20px 0 40px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">JHLOGIS</div>
+      <div class="badge">Official Developer Website</div>
+      <h1 class="hero">현장에 필요한 모바일 도구를<br>더 간결하고 실용적으로 만듭니다.</h1>
+      <p class="sub">
+        JHLOGIS는 업무 효율과 사용 편의성을 중심으로 모바일 애플리케이션을 개발하고 운영합니다.
+      </p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>개발 앱</h2>
+      <div class="app-name">슬기로운 택배생활</div>
+      <p>
+        택배·배송 업무 기록, 정산, 통계, 일정 관리 등을 한곳에서 사용할 수 있도록 만든 업무 지원 애플리케이션입니다.
+      </p>
+      <p class="meta">Android · Google Play 비공개 테스트 진행 중</p>
+      <div class="links">
+        <a class="btn primary" href="https://inscene1004.github.io/seultaeksaeng-privacy/" target="_blank" rel="noopener">개인정보처리방침</a>
+        <a class="btn" href="https://inscene1004.github.io/app-ads.txt" target="_blank" rel="noopener">app-ads.txt</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>사업자 정보</h2>
+      <p><strong>법적 사업체명:</strong> JHLOGIS</p>
+      <p class="meta">본 웹사이트는 JHLOGIS의 공식 개발자 웹사이트입니다.</p>
+    </section>
+
+    <section class="card">
+      <h2>문의</h2>
+      <div class="contact">
+        <div><strong>이메일</strong> · inscene1@naver.com</div>
+        <div>앱 관련 문의, 개인정보 관련 문의, 서비스 관련 요청은 위 이메일로 연락해 주세요.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 JHLOGIS. All rights reserved.</div>
+  </footer>
+</body>
+</html>
